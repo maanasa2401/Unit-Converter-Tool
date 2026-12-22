@@ -1,33 +1,30 @@
-# Unit-Converter-Tool
-Python based Unit Converter Tool
 Unit Converter Tool
 
 Project Description
 
-The Unit Converter Tool is a Python-based application used to convert different units easily.
+This project is a Python-based Unit Converter Tool. It converts values between different units.
 
 Features
 
-- Length Conversion
-- Weight Conversion
-- Temperature Conversion
-- Time Conversion
+- Length conversion
+- Weight conversion
+- Temperature conversion
+- Time conversion
+- Simple menu-driven interface
 
 Technologies Used
 
 - Python
-- Functions
-- Conditional Statements
-- Loops
 
 How to Run
 
-1. Download the Python file.
-2. Open it using Python IDLE or VS Code.
-3. Run the program.
-4. Select the conversion category.
-5. Enter the value and get the result.
+1. Open the Python file.
+2. Run "unit_converter.py".
+3. Select the required conversion.
+4. Enter the value.
 
-Developed By
+Internship Details
 
-Maanasa S
+- Internship Provider: CODTECH IT Solutions
+- Intern ID: CIS612
+- Task: Task 1 – Unit Converter Tool
